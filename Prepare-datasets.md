@@ -1,13 +1,12 @@
 # WGS-real
 
-/u/home/s/serghei/project/1000G/ec_10
-
+/u/home/s/serghei/project/1000G/ec_10_v2
 Convert crams to fastq
 
 ```
-while read line;do echo "samtools view -uf64 ${line}.cram  | samtools bam2fq - | gzip >${line}_1.fastq.gz">run_${line}_1.sh;done<samples_cram.txt 
+while read line;do echo "samtools view -uf64 ${line}.cram  | samtools bam2fq -  >${line}_1.fastq">run_${line}_1.sh;done<samples_cram.txt 
 
-while read line;do echo "samtools view -uf128 ${line}.cram  | samtools bam2fq - | gzip >${line}_2.fastq.gz">run_${line}_2.sh;done<samples_cram.txt 
+while read line;do echo "samtools view -uf128 ${line}.cram  | samtools bam2fq - >${line}_2.fastq">run_${line}_2.sh;done<samples_cram.txt 
 ```
 
 Randomly select 10 samples from 1000G
