@@ -1,5 +1,7 @@
 # WGS real
 
+/u/home/s/serghei/project/1000G/ec_10
+
 Convert crams to fastq
 
 ```
