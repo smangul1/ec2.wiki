@@ -1,7 +1,15 @@
 # WGS-real
 
 /u/home/s/serghei/project/1000G/ec_10_v2
-Convert crams to fastq
+- Convert crams to bam and bam to fastq
+
+```
+/u/home/s/serghei/project/1000G/ec_10
+qsub -cwd -V -N HG03792_1 -l h_data=16G,time=24:00:00 run1.sh 
+Your job 826719 ("HG03792_1") has been submitted
+[serghei@login4 ec_10]$ qsub -cwd -V -N HG03792_2 -l h_data=16G,time=24:00:00 run2.sh 
+Your job 826722 ("HG03792_2") has been submitted
+```
 
 - convert from cram to bam. cram to fastq doesn't work
 ```
