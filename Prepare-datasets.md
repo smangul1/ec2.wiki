@@ -1,4 +1,4 @@
-# WGS real
+# WGS-real
 
 /u/home/s/serghei/project/1000G/ec_10
 
@@ -28,3 +28,9 @@ Prepare downloading scripts. One per sample.
 /u/home/s/serghei/project/1000G/ec_10 16G
 /u/home/s/serghei/project/1000G/ec_10/new - 8G
 ```
+
+# WGS-sim
+
+# ImmunoSeq-real
+# ImmunoSeq-sim
+# WGS viral real
