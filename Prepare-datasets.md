@@ -1,5 +1,17 @@
 # WGS-real
 
+```
+/u/home/s/serghei/project/1000G/ec_10
+while read line; do echo "samtools view -b -T GRCh38_full_analysis_set_plus_decoy_hla.fa ${line}.cram | samtools view -uf64 - | samtools bam2fq - | gzip>${line}_1.fastq.gz">run_${line}_1.sh;done<samples_cram.txt
+
+while read line; do echo "samtools view -b -T GRCh38_full_analysis_set_plus_decoy_hla.fa ${line}.cram | samtools view -uf128 - | samtools bam2fq - | gzip>${line}_1.fastq.gz">run_${line}_2.sh;done<samples_cram.txt
+
+
+
+
+```
+
+
 /u/home/s/serghei/project/1000G/ec_10_v2
 - Convert crams to bam and bam to fastq
 
