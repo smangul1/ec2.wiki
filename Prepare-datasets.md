@@ -48,7 +48,10 @@ Randomly select 1x,2x,4x,8x,16x,32x
 
 ```
 while read line; do suffix=$(echo $line | awk '{print $2}'); n=$(echo $line | awk '{print $1}'); echo $n,$suffix; echo "zcat ../raw_fastq_gz/*R1* | head -n $n | gzip >GIB_NA12878_HG001_${suffix}X_R1.fastq.gz">run_${suffix}_1.sh; echo "zcat ../raw_fastq_gz/*R2* | head -n $n | gzip >GIB_NA12878_HG001_${suffix}X_R2.fastq.gz">run_${suffix}_2.sh;done<nLines.txt 
+/u/home/s/serghei/project/EC_survey/GIB/GIB_cov
 ```
+
+
 
 # WGS-sim
 
