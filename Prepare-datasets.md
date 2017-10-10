@@ -37,6 +37,11 @@ ftp://ftp-trace.ncbi.nih.gov/giab/ftp/data/NA12878/NIST_NA12878_HG001_HiSeq_300x
 
 ```
 
+Rename files with the same name 
+
+```
+while read line;do sample=$(echo $line | awk -F "." '{print $1}'); number=$(echo $line | awk -F "." '{print $4}'); echo $sample,$number; mv $line ${sample}_${number}.fastq.gz;done<samples.txt
+```
 
 
 # WGS-sim
