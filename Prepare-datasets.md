@@ -91,5 +91,10 @@ for f in *; do mv $f RepSeq_real_$f;done
 
 # RepSeq-sim
 
+```
+ls  | grep sim>dir.txt
+while read line; do mv ${line}/input_1.fastq ${line}_R1.fastq;done<dir.txt 
+while read line; do mv ${line}/input_2.fastq ${line}_R2.fastq;done<dir.txt
+```
 
 # WGS viral real
