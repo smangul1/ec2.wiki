@@ -1,18 +1,15 @@
+## WGS real GIB - 6 samples
 
-# Where
+- /u/home/s/serghei/project/EC_survey/GIB/GIB_cov
 
-- /u/home/i/imandric/project-zarlab/ErrorCorrection/DATASETS
-
-## WGS real GIB
-
-## WGS_sim
+## WGS_sim - 48 samples
 
 ```
 t1, t3
 /u/home/i/imandric/project-zarlab/ErrorCorrection/DATASETS/wgs_simulation/datasets
 ```
 
-# REPSEQ_sim
+# REPSEQ_sim - 
 
 ```
 /u/home/i/imandric/project-zarlab/ErrorCorrection/DATASETS/S2_dataset/reads
