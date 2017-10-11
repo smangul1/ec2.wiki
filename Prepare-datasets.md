@@ -73,12 +73,23 @@ rename
 ls | awk -F "." '{print $1}' | sort | uniq >samples.txt
 while read line;do mv ${line}.1.fastq t1_${line}_R1.fastq;done<samples.txt
 while read line;do mv ${line}.2.fastq t1_${line}_R2.fastq;done<samples.txt
+
+
+while read line;do mv ${line}.1.fastq t3_${line}_R1.fastq;done<samples.txt
+while read line;do mv ${line}.2.fastq t3_${line}_R2.fastq;done<samples.txt
 ```
 
 ```
 ls | awk -F "." '{print $1}' | sort | uniq >samples.txt
 ```
 
-# ImmunoSeq-real
-# ImmunoSeq-sim
+# RepSeq-real
+
+```
+for f in *; do mv $f RepSeq_real_$f;done
+```
+
+# RepSeq-sim
+
+
 # WGS viral real
