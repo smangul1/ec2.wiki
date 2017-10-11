@@ -14,7 +14,7 @@ from here
 https://github.com/genome-in-a-bottle/giab_data_indexes/blob/master/NA12878/sequence.index.NA12878_Illumina300X_wgs_09252015
 ```
 
-# Select 10 samples
+## Select 100 samples
 
 ```
 sort -R table.txt >table_10_samples.txt
@@ -49,6 +49,15 @@ Randomly select 1x,2x,4x,8x,16x,32x
 ```
 while read line; do suffix=$(echo $line | awk '{print $2}'); n=$(echo $line | awk '{print $1}'); echo $n,$suffix; echo "zcat ../raw_fastq_gz/*R1* | head -n $n | gzip >GIB_NA12878_HG001_${suffix}X_R1.fastq.gz">run_${suffix}_1.sh; echo "zcat ../raw_fastq_gz/*R2* | head -n $n | gzip >GIB_NA12878_HG001_${suffix}X_R2.fastq.gz">run_${suffix}_2.sh;done<nLines.txt 
 /u/home/s/serghei/project/EC_survey/GIB/GIB_cov
+
+nLines.txt :
+40000000        1
+80000000        2
+160000000       4
+320000000       8
+640000000       16
+1280000000      32
+
 ```
 
 
